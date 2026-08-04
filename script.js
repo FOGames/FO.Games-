@@ -99,7 +99,7 @@ function buildFeaturedSlider() {
     if (!container || rawGames.length === 0) return;
     const featured = rawGames.slice(0, 10);
     const fullList = [...featured,...featured,...featured];
-    container.innerHTML = fullList.map(g => `<div class="slide-card" onclick="openGameById('${g.id}')"><img src="${g.images[0]}" loading="lazy"><div class="slide-overlay"><h4>${g.title}</h4></div></div>`).join('');
+    container.innerHTML = fullList.map(g => `<div class="slide-card" onclick="location.href='games/${g.slug || g.id}.html'"><img src="${g.images[0]}" loading="lazy"><div class="slide-overlay"><h4>${g.title}</h4></div></div>`).join('');
     container.classList.add('rtl-marquee');
 }
 
@@ -208,13 +208,13 @@ function renderBatch() {
         const card = document.createElement('div');
         card.className = 'game-card';
         card.innerHTML = `<div class="media-holder"><img class="game-img" src="${game.images[0]}" alt="${game.title}" loading="lazy"><div class="card-badges">${game.isDaily? `<span class="badge daily-badge"><i class="fa-solid fa-star"></i> تحدي اليوم</span>` : ''}<span class="badge"><i class="fa-solid ${game.screenOrientation?.horizontal?'fa-square-caret-right':'fa-mobile-screen-button'}"></i></span></div></div><div class="game-meta"><div class="game-title">${game.title}</div></div>`;
-        card.onclick=()=>openGame(game);
+        card.onclick = () => { window.location.href = `games/${game.slug || game.id}.html`; };
         grid.insertBefore(card, trigger);
     });
 
-    displayedCount+=step;
+    displayedCount += step;
 
-    if(displayedCount>=filteredGames.length) {
+    if(displayedCount >= filteredGames.length) {
         trigger.innerHTML = '<i class="fa-solid fa-check"></i> <span>تم تحميل كل الألعاب</span>';
     }
 
