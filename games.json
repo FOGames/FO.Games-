@@ -14,8 +14,1148 @@
   "segments": [
     {
       "title": "Specially for you",
-      "count": 1876,
+      "count": 1898,
       "hits": [
+        {
+          "id": "124221",
+          "slug": "mine-blogger-simulator-3d",
+          "title": "Mine Blogger Simulator 3D",
+          "description": "📹 In this game, you’ll dive into the exciting world of blogging!\n\n🏆 Competitive spirit: Earn subscribers and money for every victory. Compete for the championship and become the best blogger!\n\n🎬 A variety of topics: Choose from many topics for videos and games. Record videos at home or outdoors, and create the best content by finding the right combinations!\n\n🤝 Other bloggers: Record videos and communicate with other bloggers. Make friends, build relationships, and achieve success together!\n\n⭐ Character upgrades: Improve your character’s skills and turn them into a true professional. Every video brings you not only fame and fortune but also opportunities to develop your hero.\n\nCan you become the best blogger in the game? Embark on an exciting adventure with your favorite bloggers!",
+          "howToPlayText": "1) Click the “Record New Video” button.\n2) Choose the parameters for your video.\n3) Wait for the video creation process to finish.\n4) Click the “Finish Creation” button and publish your video.\n\n🎯 Game goal: Become the #1 blogger and complete all achievements!",
+          "gameURL": "https://playgama.com/export/game/mine-blogger-simulator-3d?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/mine-blogger-simulator-3d",
+          "genres": [
+            "simulation",
+            "3d",
+            "management"
+          ],
+          "tags": [
+            "customization-games",
+            "casual-games",
+            "business-games",
+            "addictive-games",
+            "life-simulation-games",
+            "competitive-games",
+            "webgl-games",
+            "1-player-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/mine-blogger-simulator-3d/preview/790e43b1606a49e89846d453f27c2f52?width=448",
+            "https://static.playgama.com/p-img/pg/mine-blogger-simulator-3d/icon/f509c3edf3f34571b041033c75d4b343?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "ac3d70c6c13f4c0ea99892aa6b52d7b4",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/mine-blogger-simulator-3d?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124220",
+          "slug": "knife-tower",
+          "title": "Knife Tower",
+          "description": "Race up a colorful tower, throw knives into every block, and reach the top before your rival. Time each shot around the bouncing ball, build combos with precise hits, collect coins, unlock new knives, and upgrade your speed, combo range, and income.",
+          "howToPlayText": "Tap and hold to throw knives into the tower. Avoid hitting the bouncing ball. Land accurate shots to break blocks, create combos, and climb faster. Reach the final block before your opponent to win. Use earned coins to unlock knives and improve your upgrades.",
+          "gameURL": "https://playgama.com/export/game/knife-tower?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/knife-tower",
+          "genres": [
+            "action",
+            "arcade",
+            "skill",
+            "3d",
+            "popular"
+          ],
+          "tags": [
+            "reaction-games",
+            "knife-games",
+            "hyper-casual-games",
+            "competitive-games",
+            "collecting-games",
+            "1-player-games",
+            "timing-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/knife-tower/preview/ee888224b558406ea3dbc7688876b4b0?width=448",
+            "https://static.playgama.com/p-img/pg/knife-tower/icon/efe6f2fc04394a0f883d96923c7871f5?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "8660594d05aa425ab302adbb73fe7a52",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "it-IT",
+            "ja-JP",
+            "pl-PL",
+            "pt-PT",
+            "ru-RU",
+            "tr-TR"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/knife-tower?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124218",
+          "slug": "tnt-sandbox",
+          "title": "TNT Sandbox",
+          "description": "\"TNT Sandbox\" is an obby-style block sandbox where your main goal is to blow everything up with TNT.\n\nEarn rewards for explosions and building, buy powerful TNT, and enjoy the destruction!\n\nThe game features spreading fire: ignite not only TNT, but trees too!\n\nExplore a randomly generated world with caves and bodies of water, but don't forget to blow it all up!",
+          "howToPlayText": "Controls\n\nComputers:\nWASD - character movement.\nSpace - jump.\n\nMobile Devices:\nJoystick - character movement.\nButton in lower right corner - jump.\nSwipe screen to rotate camera.",
+          "gameURL": "https://playgama.com/export/game/tnt-sandbox?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/tnt-sandbox",
+          "genres": [
+            "arcade",
+            "3d",
+            "obby",
+            "physics",
+            "blocks"
+          ],
+          "tags": [
+            "destruction-games",
+            "blow-up-games",
+            "smash-games",
+            "tnt-games",
+            "mine-games",
+            "sandbox-games",
+            "building-games",
+            "fire-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/tnt-sandbox/preview/b6f295ee05cf4d438fdd5e48cbae0db1?width=448",
+            "https://static.playgama.com/p-img/pg/tnt-sandbox/icon/afb6083d96504628aab96223d02a66b5?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "179f699500e94e3f90cba40edae7c4f8",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/tnt-sandbox?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124217",
+          "slug": "dragon-annihilation",
+          "title": "Dragon Annihilation",
+          "description": "These dragons from hell, under the witch's spell, are going to destroy the village you dwell! The only way to repel, is to show them the power of your shell!",
+          "howToPlayText": "1.Build turrets to destroy waves of incoming dragons.\n2.Combine two identical turrets to create a stronger unit (turret fusion).\n3.Drag and position turrets anywhere on the grid.\n4.Each dragon eliminated rewards gold to reinvest in defences.",
+          "gameURL": "https://playgama.com/export/game/dragon-annihilation?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/dragon-annihilation",
+          "genres": [
+            "arcade",
+            "strategy",
+            "monster",
+            "merge",
+            "dragon",
+            "tower-defense"
+          ],
+          "tags": [
+            "2d-games",
+            "fantasy-games",
+            "defense-games",
+            "1-player-games",
+            "arcade-shooter",
+            "action-adventure",
+            "2d-action"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/dragon-annihilation/preview/61a08dfb01364a69a6ff99c6d7be7b1e?width=448",
+            "https://static.playgama.com/p-img/pg/dragon-annihilation/icon/fa72908378444e3990e62ebfcbd77252?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "978caf58972942889a679b1d26ed9085",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/dragon-annihilation?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124212",
+          "slug": "idle-chicken-farm",
+          "title": "Idle Chicken Farm",
+          "description": "Idle Chicken Farm is an idle/merge farming game where players start with a single chicken and build a thriving egg production business. Earn money by selling eggs, merge chickens to unlock stronger breeds, and upgrade your coop, production line, and delivery system. The game's unique hatchery mechanic lets players choose between selling eggs for guaranteed profit or incubating them for a chance to hatch new chickens and earn bonus rewards. With simple controls, strategic decision-making, and satisfying progression, Idle Chicken Farm offers a fun and rewarding gaming experience.",
+          "howToPlayText": "Build Your Ultimate Egg Farm!\nStart with a single chicken and grow it into a thriving egg production empire. Collect and sell eggs, merge chickens to unlock stronger breeds, upgrade your coop and production line, and expand your farm with new facilities. Take a risk by incubating eggs for a chance to hatch new chickens and earn valuable rewards!\n\nDesktop Controls\nLeft Mouse Click: Interact with all game elements.\nClick & Hold + Drag: Collect and sell multiple eggs by dragging the cursor across them.\nMobile Controls\nTap: Interact with all game elements.\nTap & Drag: Collect and sell multiple eggs by dragging your finger across the eggs.",
+          "gameURL": "https://playgama.com/export/game/idle-chicken-farm?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/idle-chicken-farm",
+          "genres": [
+            "arcade",
+            "simulation",
+            "animals",
+            "clicker",
+            "merge",
+            "farm",
+            "idle"
+          ],
+          "tags": [
+            "casual-games",
+            "business-games",
+            "chicken-games",
+            "collecting-games",
+            "1-player-games",
+            "incremental-games",
+            "building-games",
+            "animal-clicker"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/idle-chicken-farm/preview/1bd710f2fa474263861a495a210ea93f?width=448",
+            "https://static.playgama.com/p-img/pg/idle-chicken-farm/icon/b9c002f37ffc42bb9eced88f9a0d13ed?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "64eeb0165ef74ffab4ecef5fddec20e3",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/idle-chicken-farm?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124211",
+          "slug": "starweave-make-constellations",
+          "title": "Starweave Make Constellations",
+          "description": "Starweave is a breathtaking, meditative puzzle game where you restore balance to the universe one strand of light at a time. Guided by ancient celestial dust, your journey begins with a single spark. Draw glowing pathways between pulsing star nodes to weave intricate constellations. Whether you are looking to sharpen your mind with elegant geometric puzzles or simply wash away stress of the day with soothing ambient soundscapes.",
+          "howToPlayText": "Use mouse to click and drag to connect the stars and make constellations in the sky, use hints for the correct connection",
+          "gameURL": "https://playgama.com/export/game/starweave-make-constellations?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/starweave-make-constellations",
+          "genres": [
+            "puzzle",
+            "arcade",
+            "cozy",
+            "brain",
+            "logic"
+          ],
+          "tags": [
+            "casual-games",
+            "relaxing-games",
+            "brain-training-games",
+            "connect-games",
+            "mind-games",
+            "1-player-games",
+            "geometry-games",
+            "ai-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/starweave-make-constellations/preview/d906c9e430e14ebda5fc8ec28d9d6fce?width=448",
+            "https://static.playgama.com/p-img/pg/starweave-make-constellations/icon/5e5c3df11a2147088dcbfccdfc2b24f1?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/starweave-make-constellations?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124209",
+          "slug": "petdoku-cozy-puzzle-games",
+          "title": "Petdoku: Cozy Puzzle Games",
+          "description": "Get ready for an exciting challenge with a thrilling twist on two classic games! Dive into a captivating puzzle that merges the strategic thinking of Minesweeper with the number-crunching fun of Sudoku, all while uncovering the hidden map of your dog's favorite territory.\nCan you solve it and reveal where your furry friend's adventures lie?",
+          "howToPlayText": "Tap – Mark a cell with an X.\nDouble Tap – Place a dog in a cell.\nDrag – Mark multiple cells quickly.\nSwipe – Move across cells to mark them.\nUndo – Reverse your last move.\nHint – Get help with the next move.",
+          "gameURL": "https://playgama.com/export/game/petdoku-cozy-puzzle-games?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/petdoku-cozy-puzzle-games",
+          "genres": [
+            "puzzle",
+            "arcade",
+            "animals",
+            "sudoku",
+            "cozy"
+          ],
+          "tags": [
+            "casual-games",
+            "brain-training-games",
+            "pet-games",
+            "cute-games",
+            "mind-games",
+            "1-player-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/petdoku-cozy-puzzle-games/preview/d2acd01eb9244a9f9ff30a6ba8b328a7?width=448",
+            "https://static.playgama.com/p-img/pg/petdoku-cozy-puzzle-games/icon/b5fbe4869ec143ae973791035fbdc017?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/petdoku-cozy-puzzle-games?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124201",
+          "slug": "sway--tower-builder",
+          "title": "Sway - Tower Builder",
+          "description": "Sway is a relaxing one-tap tower builder. It's simple, no need to remember thousands of rules and combinations.\n\nSimply stack blocks high, keep them steady and comete with other players! ",
+          "howToPlayText": "A block swings from a crane — tap at just the right moment to drop it onto the tower. Line it up for a \"Perfect\" and the tower grows steadily; miss, and it topples. \n\nThree misses and the run is over — so keep it steady and reach for a new best.",
+          "gameURL": "https://playgama.com/export/game/sway--tower-builder?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/sway--tower-builder",
+          "genres": [
+            "arcade",
+            "skill",
+            "cozy",
+            "blocks"
+          ],
+          "tags": [
+            "casual-games",
+            "relaxing-games",
+            "addictive-games",
+            "one-button-games",
+            "1-player-games",
+            "timing-games",
+            "building-games",
+            "simple-games",
+            "stacking-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/sway--tower-builder/preview/e4c9f9c5751b421c9d5be1bb36e690a5?width=448",
+            "https://static.playgama.com/p-img/pg/sway--tower-builder/icon/358210bb7162475bb1dd34f96542ee85?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/sway--tower-builder?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124200",
+          "slug": "exploring-the-galaxy-1-andora",
+          "title": "Exploring the Galaxy 1: Andora",
+          "description": "Exploring the Galaxy 1: Andora — free online game. Build a planet, gather resources, craft, unlock new lands. Play in browser, no download.",
+          "howToPlayText": "PC - WASD + mouse, phone - joystick + touch\n1. Move around Andora and gather resources: chop trees, break rocks, collect ore.\n2. Take your haul to processing and workshops to get materials for upgrades and crafting.\n3. Upgrade your tools to gather faster and unlock tougher resources.\n4. Spend resources to expand the planet: unlock new land tiles and unexplored areas.\n5. Explore different biomes, find new materials, and complete quests for rewards.\n6. Carefully avoid or shoo away bothersome creatures so you can keep building in peace.\n7. Grow your production: build and speed up facilities to progress faster.\n\nTip: upgrade tools first, then expand territory — progress will be steadier. Welcome to Andora!",
+          "gameURL": "https://playgama.com/export/game/exploring-the-galaxy-1-andora?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/exploring-the-galaxy-1-andora",
+          "genres": [
+            "arcade",
+            "adventure",
+            "simulation",
+            "survival",
+            "management",
+            "crafting",
+            "space"
+          ],
+          "tags": [
+            "collecting-games",
+            "desktop-games",
+            "1-player-games",
+            "sandbox-games",
+            "building-games",
+            "resource-management-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/exploring-the-galaxy-1-andora/preview/c47ab12f0f044b60bf86155da43604b8?width=448",
+            "https://static.playgama.com/p-img/pg/exploring-the-galaxy-1-andora/icon/aaec09c4907d41fabbd4957378130a6f?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "de-DE",
+            "pt-PT",
+            "ru-RU",
+            "tr-TR"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/exploring-the-galaxy-1-andora?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124199",
+          "slug": "moon-potato-clicker",
+          "title": "Moon Potato Clicker",
+          "description": "In Moon Potato Clicker your goal is to create the biggest potato economy on the moon, that ever existed. But you need to protect your citizens against different kind of threats.. like alien invasions, earthquakes and more.",
+          "howToPlayText": "Play with simple touch or mouse controls! Harvest regular crops to grow your moon colony, and collect golden potatoes to unlock special abilities and rare upgrades.",
+          "gameURL": "https://playgama.com/export/game/moon-potato-clicker?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/moon-potato-clicker",
+          "genres": [
+            "arcade",
+            "clicker",
+            "management",
+            "space",
+            "idle"
+          ],
+          "tags": [
+            "casual-games",
+            "addictive-games",
+            "endless-games",
+            "1-player-games",
+            "incremental-games",
+            "evolution-games",
+            "planet-clicker"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/moon-potato-clicker/preview/9265a5cbd90e4e7ca2cdf791fa6a715d?width=448",
+            "https://static.playgama.com/p-img/pg/moon-potato-clicker/icon/12ef8e309cb14dd48d8e2ff3c17464b1?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "5588b9d4e5f94beeafa5f08e25e20620",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/moon-potato-clicker?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124197",
+          "slug": "fortress-clash",
+          "title": "Fortress Clash",
+          "description": "Fixed the reported issue: progress was not restored after a reload.\n\nRoot cause: bridge.storage.get() returns the saved value already parsed as an object, while the game expected a JSON string and parsed it again, which threw and silently discarded the save.\n\nChanges:\n- storage.get() now accepts both shapes (object and string).\n- The save is loaded BEFORE gameplay is shown: a loading screen is displayed and input is ignored until storage.get() resolves, so a fresh default save can no longer overwrite real progress during startup.\n- Saves carry a revision counter, so after \"finish a level, then buy an upgrade\" the newest copy always wins instead of an older one at the same level.\n- Any pending write is flushed on page hide / unload, so the last action before a reload is never lost.\n\nVerified in the QA tool: state written before Reload game is fully restored after it.",
+          "howToPlayText": "Pick a block or unit from the bottom tray, then tap the grid to place it on your cart and build your fort and army. Blocks cost coins; every win pays out coins and lets you choose a bonus reward. Press Battle to launch - your archers and units fire at the enemy fort automatically. Win by destroying the enemy king: knock him off his cart, bury him in rubble, or blast through his walls. Spend coins on the Upgrade screen to level up units and unlock new weapons (cannon, crossbow, laser, grenade). Play with mouse or touch - no keyboard needed.",
+          "gameURL": "https://playgama.com/export/game/fortress-clash?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/fortress-clash",
+          "genres": [
+            "action",
+            "arcade",
+            "strategy",
+            "shooting",
+            "tower-defense",
+            "stickman"
+          ],
+          "tags": [
+            "addictive-games",
+            "endless-games",
+            "defense-games",
+            "1-player-games",
+            "castle-games",
+            "2d-shooter"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/fortress-clash/preview/a55cccca7b9142e6a6107e15beb4c25b?width=448",
+            "https://static.playgama.com/p-img/pg/fortress-clash/icon/0b25f5cd704f43f09550db399e619e14?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/fortress-clash?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124195",
+          "slug": "sort-puzzle",
+          "title": "Sort Puzzle",
+          "description": "«Sort Master: Adventure Time» is a relaxing and fun anti-stress puzzle game that develops mental skills and relieves stress by providing mini-games from sorting to arranging school items with obstacles.\n\nGame Features:\n🎯 Variety of mini-games for each level;\n🎨 Attractive graphics;\n🍀 Relaxation and stress relief;\n🎮 Smooth and convenient game mechanics;\n🧠 Development of creative abilities.",
+          "howToPlayText": "Use simple taps, drags, and connections to solve different mini-puzzles as you embark on a fun adventure.",
+          "gameURL": "https://playgama.com/export/game/sort-puzzle?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/sort-puzzle",
+          "genres": [
+            "puzzle",
+            "kids",
+            "brain",
+            "logic"
+          ],
+          "tags": [
+            "casual-games",
+            "relaxing-games",
+            "brain-training-games",
+            "sorting-games",
+            "mind-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/sort-puzzle/preview/fa482d7b0e8240f3ab84401cf3cf5822?width=448",
+            "https://static.playgama.com/p-img/pg/sort-puzzle/icon/de682776cc8147f4b2141ea029459351?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "de-DE",
+            "es-ES",
+            "ru-RU",
+            "tr-TR"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/sort-puzzle?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124194",
+          "slug": "field-of-blooms",
+          "title": "Field of Blooms",
+          "description": "Your garden dried out. But you can save it!\nSweep the watering can across the field and dry sprouts open in a line behind your cursor. Then the fertilizer turns them into fat golden heads, then the basket collects the lot. Cash in what you gathered, buy a wider spray and a longer timer, and go back for more. Harvest the whole map and the season starts over, permanently richer!",
+          "howToPlayText": "Mouse: move to guide your tool, nothing to click or hold. Move to the edge of the screen to scroll the garden.\nTouch: hold and drag your finger. Drag near the edge to scroll.\nSpace, Esc or Tab pauses.\n1, 2, 3 or the buttons at the bottom switch tools.",
+          "gameURL": "https://playgama.com/export/game/field-of-blooms?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/field-of-blooms",
+          "genres": [
+            "arcade",
+            "simulation",
+            "mouse"
+          ],
+          "tags": [
+            "casual-games",
+            "relaxing-games",
+            "hyper-casual-games",
+            "collecting-games",
+            "1-player-games",
+            "ai-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/field-of-blooms/preview/58e8f8cf01b94a89a846cdb6d91f59aa?width=448",
+            "https://static.playgama.com/p-img/pg/field-of-blooms/icon/8f7bfb1c72c84049a3e90c1badbd6a14?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "zh-CN",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "hi-IN",
+            "id-ID",
+            "it-IT",
+            "ja-JP",
+            "ko-KR",
+            "pl-PL",
+            "pt-PT",
+            "ru-RU",
+            "th-TH",
+            "tr-TR",
+            "uk-UA",
+            "vi-VN"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/field-of-blooms?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124192",
+          "slug": "lane-clash",
+          "title": "Lane Clash",
+          "description": "Lane Hold is a casual 3D lane-defense game. Hold your fortress across five parallel lanes: tap a lane shield to spawn warriors, clash power head-on, and stop enemies before they breach the wall. Clear short waves, upgrade lanes and the base between rounds, and use Shield, Bomb, and Freeze when the pressure rises — no joystick, no chasing camera, just tense lane battles.",
+          "howToPlayText": "Defend your fortress across five lanes. Enemies run toward your wall — tap a lane shield to spawn warriors (when cooldown is ready). When units clash, their power cancels out: the weaker is destroyed, the stronger keeps going with the leftover power. If an enemy reaches the wall, your base loses HP equal to that enemy’s power.\n\nHow to win\nClear each wave by defeating or blocking all enemies before your base HP drops to zero. Survive the wave to earn rewards, upgrade your lanes, and advance to the next wave.\n\nUpgrades & items\n\nLane gears: upgrade tier and power with coins, cooldown with gems\nWall HP bar: base upgrades and repair\nInventory: Shield (arm a lane), Bomb (clear nearby enemies), Freeze (slow a lane)\nTap coins on the field to collect them\nAd Rewards: watch ads for gems and coins\nItems shop (tap an empty inventory slot): buy items with gems; in-apps when payments are available\n\nControls\n\nMouse / touch: tap a lane shield to spawn\nInventory buttons: use Shield, Bomb, or Freeze during a wave\nContinue: after a win\nSoft Retry (watch an ad for an easier wave) or Back: after a defeat",
+          "gameURL": "https://playgama.com/export/game/lane-clash?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/lane-clash",
+          "genres": [
+            "arcade",
+            "tower-defense"
+          ],
+          "tags": [
+            "casual-games",
+            "defense-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/lane-clash/preview/9ff97d232cee4d7392ce2e43f94cdf50?width=448",
+            "https://static.playgama.com/p-img/pg/lane-clash/icon/382c4d3f957b40bd9a8f522eac84f81a?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US",
+            "zh-CN",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "it-IT",
+            "ja-JP",
+            "ko-KR",
+            "pl-PL",
+            "ru-RU",
+            "tr-TR"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/lane-clash?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124191",
+          "slug": "up-jelly-up",
+          "title": "Up Jelly! Up!",
+          "description": "A quality physics arcade game where little jelly substances keep drowning over and over again. Only you can protect them!\n\nThe game offers a visually appealing look and simple controls, making it accessible to players of all ages and experience levels.\n\nJump higher, survive longer and never give up!",
+          "howToPlayText": "Click the mouse into an empty space or touch the screen to make a jump.\nChoose the right time to make the jump without drowning.\nCollect jelly bonuses to spend on starting boosts or unlocking new skins.",
+          "gameURL": "https://playgama.com/export/game/up-jelly-up?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/up-jelly-up",
+          "genres": [
+            "arcade",
+            "skill",
+            "3d",
+            "physics"
+          ],
+          "tags": [
+            "casual-games",
+            "hyper-casual-games",
+            "endless-games",
+            "jelly-games",
+            "challenging-games",
+            "cute-games",
+            "jumping-games",
+            "1-player-games",
+            "high-quality-games",
+            "simple-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/up-jelly-up/preview/29f6d4d7db4a4e46b597bf6f1553b679?width=448",
+            "https://static.playgama.com/p-img/pg/up-jelly-up/icon/c26e99634b12421d9cfbfea45f933a13?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "837ef5f1b4914903b0e29a0ba4c1ab4e",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/up-jelly-up?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124188",
+          "slug": "zombies-ate-my-castle",
+          "title": "Zombies ate my Castle",
+          "description": "Zombies Ate My Castle is a tower defense game where you command an army of zombies to protect your fortress. Strategically deploy your undead allies, summon zombie carriers to revive fallen foes, and unleash powerful spells to turn the tide in battle. Collect coins from victories to upgrade your skills and boost your army. Can you save the zombie princess?",
+          "howToPlayText": "Recruit zombies, collect fallen enemies for resources, and defend your castle from every wave of attackers.\n\nControls: Use the mouse or touchscreen to select units and press buttons.",
+          "gameURL": "https://playgama.com/export/game/zombies-ate-my-castle?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/zombies-ate-my-castle",
+          "genres": [
+            "strategy",
+            "zombie",
+            "monster",
+            "tower-defense"
+          ],
+          "tags": [
+            "2d-games",
+            "fantasy-games",
+            "heroes-games",
+            "defense-games",
+            "1-player-games",
+            "castle-games",
+            "action-adventure"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/zombies-ate-my-castle/preview/45ee49872a9d4f938d4b93bb770c5688?width=448",
+            "https://static.playgama.com/p-img/pg/zombies-ate-my-castle/icon/fbf43ac93baf4f47bbb27bbf9f85240c?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "it-IT",
+            "pl-PL"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/zombies-ate-my-castle?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124184",
+          "slug": "smash-and-break",
+          "title": "Smash and Break",
+          "description": "Smash and Break — a juicy voxel destruction sandbox where you can blow anything to pieces!\n\n100 objects are waiting their turn: a mouth-watering burger, a birthday cake, a gaming PC, a helicopter, a piano, a fish tank, and even a capybara. Every object is built from thousands of voxel cubes and breaks apart for real: chunks chip off and tumble down, liquid pours out through the holes, fire spreads across anything flammable, and glass bursts into a spray of shards.\n\nNo timers, no penalties, no game overs. Just you, a pile of objects, and total freedom to destroy. The perfect stress reliever!",
+          "howToPlayText": "• Click (or tap) an object — every hit destroys voxels\n• Hold — automatic weapons keep firing on their own\n• Rotate the object: right mouse button, two fingers, or the arrow keys / A and D\n• Pick a tool in the panel on the left — each one destroys in its own way\n• Break most of the object to unlock the next one\n• Collect the stars hidden inside the cubes — they give bonus XP",
+          "gameURL": "https://playgama.com/export/game/smash-and-break?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/smash-and-break",
+          "genres": [
+            "action",
+            "arcade",
+            "3d",
+            "physics"
+          ],
+          "tags": [
+            "2d-games",
+            "cube-games",
+            "casual-games",
+            "voxel-games",
+            "destruction-games",
+            "relaxing-games",
+            "destroy-games",
+            "blow-up-games",
+            "smash-games",
+            "webgl-games",
+            "1-player-games",
+            "demolition-games",
+            "sandbox-games",
+            "crush-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/smash-and-break/preview/c58d872f8ddd447c81945a5c5a6b085a?width=448",
+            "https://static.playgama.com/p-img/pg/smash-and-break/icon/4daddff3f2194943a409f70d331d5ae9?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "55da46f46f8145618b7b1cb2c96ad033",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": false,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/smash-and-break?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124181",
+          "slug": "obby-battle-arena",
+          "title": "Obby: Battle Arena",
+          "description": "Exciting third-person shooter with beautiful graphics, where exciting battles, cool guns, and a real battle arena await you!",
+          "howToPlayText": "In the game, you can choose the game mode and maps on which you will play. There are many skins and additional accessories for the character.\n\nControls in the game on PC:\n\nWASD - movement\n1, 2, 3, 4 - change weapons\nShift - fast run (weapon is hidden)\nR - reload\nF - hide weapon (increases movement speed)\n\nLMB - shoot\nRMB - aim\n\nEsc - game menu\nTab - leaderboard",
+          "gameURL": "https://playgama.com/export/game/obby-battle-arena?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/obby-battle-arena",
+          "genres": [
+            "action",
+            "3d",
+            "shooting",
+            "gun",
+            "obby"
+          ],
+          "tags": [
+            "bullet-games",
+            "3rd-person-shooter-games",
+            "desktop-games",
+            "1-player-games",
+            "third-person-shooter-games",
+            "action-fighting",
+            "fast-paced-action"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/obby-battle-arena/preview/7e9871b61f4a4071bc665fc8ab29489d?width=448",
+            "https://static.playgama.com/p-img/pg/obby-battle-arena/icon/a09243d9cd0e4d4c83355a3a6df7e224?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "e62a46660d1f40659a69d3fd67623eee",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/obby-battle-arena?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124171",
+          "slug": "rumbox-designer",
+          "title": "Rumbox Designer",
+          "description": "\"Rumbox Designer\" is a game about creating cozy mini—rooms in a box: arrange furniture, combine objects and assemble beautiful scenes step by step. \nThe style is a pastel isometry with simple shapes and soft shadows, so that the process is perceived as calm creativity. \nCollect rumboxes from objects: furniture, decor, room details. \nExperiment with the arrangement to find the most harmonious compositions. \nUnlock new sets and room themes by adding to your collection. \nComplete the levels/tasks and develop your rumbox studio.",
+          "howToPlayText": "Place objects (furniture, decor) in the room and move them until the composition becomes neat and cozy. \nIf an item doesn't fit, remove it and try another one — the goal is to assemble a harmonious mini‑scene. \nComplete the room's assembly, receive a reward, and unlock new themes/sets for the next rumboxes.",
+          "gameURL": "https://playgama.com/export/game/rumbox-designer?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/rumbox-designer",
+          "genres": [
+            "puzzle",
+            "3d",
+            "decoration",
+            "management",
+            "cozy"
+          ],
+          "tags": [
+            "2d-games",
+            "customization-games",
+            "casual-games",
+            "relaxing-games",
+            "creativity-games",
+            "cute-games",
+            "collecting-games",
+            "isometric-games",
+            "1-player-games",
+            "building-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/rumbox-designer/preview/95269578a9754c8cacef0e50995199c0?width=448",
+            "https://static.playgama.com/p-img/pg/rumbox-designer/icon/bc40a8d299c64169942e0bdfd6eb5238?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "it-IT",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/rumbox-designer?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124169",
+          "slug": "mine-obby-3d-car-wash-tycoon",
+          "title": "Mine Obby 3D: Car Wash Tycoon",
+          "description": "🚗 “Mine Obby 3D: Car Wash Tycoon” lets you build a small car wash and turn it into a huge automotive complex!\n\n💦 Develop your car wash\nUnlock foam, brushes, rinsing, drying, polishing, and other services.\n\n💰 Earn money\nServe cars, wait for them to reach the cash register, and collect your earnings.\n\n🏗️ Expand your business\nBuild a gas station, café, and repair shop. Upgrade every facility to increase your income.\n\n🚦 Manage the traffic\nAdd more cars, improve their speed, and unlock gold, emerald, and diamond roads.\n\n🐾 Collect pets\nEquip pets to increase your character’s running speed.\n\n⭐ Unlock every upgrade and become the ultimate car wash tycoon!",
+          "howToPlayText": "💻 PC:\nWASD - character movement 🏃\nRight mouse button - rotate camera 🔄\nLeft mouse button - interact ⛏️\nSpace - jump 🦘\n\n📱 Mobile devices:\nJoystick - character movement 🏃\nTouch screen - rotate camera 🔄\nAction button - interact ⛏️\nJump button - jump 🦘",
+          "gameURL": "https://playgama.com/export/game/mine-obby-3d-car-wash-tycoon?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/mine-obby-3d-car-wash-tycoon",
+          "genres": [
+            "simulation",
+            "3d",
+            "tycoon",
+            "obby",
+            "management",
+            "idle"
+          ],
+          "tags": [
+            "business-games",
+            "collecting-games",
+            "incremental-games",
+            "building-games",
+            "resource-management-games",
+            "roblox-tycoon"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/mine-obby-3d-car-wash-tycoon/preview/67906f4a72f44748a871323a90cf0b9c?width=448",
+            "https://static.playgama.com/p-img/pg/mine-obby-3d-car-wash-tycoon/icon/f0539295de3a4e1b9c498e8932a598ad?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU",
+            "tr-TR"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/mine-obby-3d-car-wash-tycoon?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "124167",
+          "slug": "mine-obby-1-dig-power-per-hit",
+          "title": "Mine Obby: +1 Dig Power per Hit",
+          "description": "🧱 Blocky Adventure\nDive into a blocky world of mines, obby challenges, and upgrades! Break blocks, pass obstacles, and grow stronger with every hit.\n\n⚒️ +1 Dig Power per Hit\nEvery hit increases your digging power. The more you hit, the faster you break stone, ore, and tough layers of the ground.\n\n💎 Resources and Rewards\nCollect resources, unlock new depths, and earn rewards for your progress. Each stage becomes more exciting and challenging.\n\n🎒 Skins and Pickaxes\nChange your hero’s look, unlock new skins, choose pickaxes, and create your own style in the blocky world.\n\n🚀 Dig Deeper and Deeper\nUpgrade your hero, set new records, and see how far you can go!",
+          "howToPlayText": "💻 PC:\nWASD - character movement 🏃\nRight mouse button - rotate camera 🔄\nLeft mouse button - interact ⛏️\nSpace - jump 🦘\n\n📱 Mobile devices:\nJoystick - character movement 🏃\nTouch screen - rotate camera 🔄\nAction button - interact ⛏️\nJump button - jump 🦘",
+          "gameURL": "https://playgama.com/export/game/mine-obby-1-dig-power-per-hit?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/mine-obby-1-dig-power-per-hit",
+          "genres": [
+            "simulation",
+            "3d",
+            "clicker",
+            "obby",
+            "minecraft",
+            "idle"
+          ],
+          "tags": [
+            "casual-games",
+            "voxel-games",
+            "addictive-games",
+            "digging-games",
+            "collecting-games",
+            "incremental-games",
+            "building-games",
+            "mining-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/mine-obby-1-dig-power-per-hit/preview/593e85570d9a4e4684a718d9b7993205?width=448",
+            "https://static.playgama.com/p-img/pg/mine-obby-1-dig-power-per-hit/icon/074d3d33212d401cbeecb0bcbbfd60d0?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "e9ac757dee7e41a0a2d3102d34482546",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU",
+            "tr-TR"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/mine-obby-1-dig-power-per-hit?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
         {
           "id": "124151",
           "slug": "merge-rush-attack",
@@ -822,7 +1962,7 @@
           "slug": "3d-chess--arcane-edition",
           "title": "3D Chess - Arcane Edition",
           "description": "Step into a mystical enchanted garden and play chess like never before.\n\n3D Chess - Arcane Edition brings the classic strategy game to life with stunning 3D visuals, hand-crafted copper and gold pieces, and an immersive fairytale atmosphere. Challenge spirits across three difficulty levels — from casual fun to a serious test of skill.\nWhether you're a beginner learning the game or a seasoned player looking for a quick match, this beautifully crafted chess experience is designed to captivate and challenge.\n\nAvailable in 21 languages.",
-          "howToPlayText": "Tap a piece to select it, then tap a highlighted square to move. The glowing dots show your legal moves. Capture enemy pieces by moving onto their square. Put the opponent's king in checkmate to win.\n\nControls:\n\nTap/click a piece to select it.\nTap/click a highlighted square to move.\nDrag to rotate the camera around the board.\nPinch or scroll to zoom in/out.\nUse the Hint button (lightbulb) to reveal the best move (3 per game, watch a short ad).\nAccess Settings (gear icon) to change difficulty, toggle move hints, or mute audio.\n",
+          "howToPlayText": "Tap a piece to select it, then tap a highlighted square to move. The glowing dots show your legal moves. Capture enemy pieces by moving onto their square. Put the opponent's king in checkmate to win.\n\nControls:\n\nTap/click a piece to select it.\nTap/click a highlighted square to move.\nDrag to rotate the camera around the board.\nPinch or scroll to zoom in/out.\nUse the Hint button (lightbulb) to reveal the best move (3 per game, watch a short ad).\nAccess Settings (gear icon) to change difficulty, toggle move hints, or mute audio.\n\nFAQ's:\n\n1: How do I play against a friend in 3D Chess - Arcane Edition? \nTap \"Play a Friend\" on the landing screen to create a private room, then share the room code. The other person can open the link and play as the other colour.\n\n2: Do I need an account to play? \nNo. There's no login and no database — just pick a name, play, and close the tab when you're done. Multiplayer rooms are temporary: once everyone leaves, the game and its history are gone for good.\n\n3: How strong is the computer opponent? \n3D Chess - Arcane Chess runs Stockfish, one of the strongest chess engines in the world, directly in your browser. You can set it to Easy, Medium, or Hard from the settings before or during a solo game.\n\n4: Can I get a hint if I'm stuck? \nYes — the lightbulb button offers up to 3 hints per game (with a short cooldown between uses), highlighting the engine's recommended move. In solo mode this is a rewarded feature.\n\n5: Does 3D Chess - Arcane Edition work on mobile? \nYes. Pieces can be tapped or dragged with touch, the camera automatically adapts the board framing to phone screens, and the game rotates itself into a landscape layout on upright phones so the board isn't cramped in portrait.\n",
           "gameURL": "https://playgama.com/export/game/3d-chess--arcane-edition?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/3d-chess--arcane-edition",
           "genres": [
@@ -2385,7 +3525,7 @@
           ],
           "videos": [
             {
-              "playgama_id": "8097a41585d849f9993a284470fc8ef2",
+              "playgama_id": "133b2680a7574873bca712a6e0b5b5fa",
               "external_url": "",
               "type": "gameplay"
             }
@@ -5419,6 +6559,60 @@
           "embed": "<iframe src='https://playgama.com/export/game/solve-the-maze?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
         {
+          "id": "123645",
+          "slug": "obby-all-games-dash-or-die",
+          "title": "Obby All Games: Dash or Die",
+          "description": "Welcome to a colorful world of obby parkour packed with exciting maps, fun mini-games, and challenging obstacles!\n\nRun across giant platforms, jump over gaps, dodge traps, and try to reach the finish line. Every map offers a new adventure: conquer colorful rainbow courses, escape from rising lava, explore a giant obstacle map, or test your skills in an awesome bike parkour challenge!\n\nSpeed, skill, and perfect timing are the keys to victory. Some obstacles may look easy, but one wrong jump can send you back for another try!\n\nThe game features:\n\n🌈 Colorful rainbow obstacle courses\n🔥 An exciting escape from rising lava\n🚲 Challenging parkour on a bike\n🏃 Giant maps filled with platforms and traps\n⭐ Fun obby challenges with different difficulty levels\n\nChoose your favorite map, overcome every obstacle, and prove that you are a true obby parkour master!",
+          "howToPlayText": "Choose an obby map or mini-game and try to reach the finish line. Jump across platforms, avoid traps, and do not fall into the gaps. In the lava challenge, move quickly before the rising lava catches you. During bike parkour, control your bike carefully and keep your balance on difficult obstacles.\n\nDesktop controls:\n\nW, A, S, D — move your character or control the bike.\nSpace — jump.\nMouse — move the camera and look around.\n\nMobile controls:\n\nUse the virtual joystick to move.\nTap the jump button to overcome obstacles.\nSwipe across the screen to rotate the camera.",
+          "gameURL": "https://playgama.com/export/game/obby-all-games-dash-or-die?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/obby-all-games-dash-or-die",
+          "genres": [
+            "adventure",
+            "skill",
+            "running",
+            "platform",
+            "obby",
+            "parkour"
+          ],
+          "tags": [
+            "reaction-games",
+            "dash-games",
+            "avoid-games",
+            "obstacles-games",
+            "challenging-games",
+            "jumping-games",
+            "challenge-games",
+            "trap-games",
+            "agility-games",
+            "timing-games",
+            "67-obby"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/obby-all-games-dash-or-die/preview/d075ec8bb5604bc4b6a7f22878479709?width=448",
+            "https://static.playgama.com/p-img/pg/obby-all-games-dash-or-die/icon/61e2ad19f78c460aa0f8e28cfff26366?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/obby-all-games-dash-or-die?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
           "id": "123644",
           "slug": "cube-sort",
           "title": "Cube Sort",
@@ -6194,12 +7388,12 @@
             "fast-paced-action"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/flying-robot-transform-car-games/preview/34ac37911e2d4c77ac8cd41425065fac?width=448",
-            "https://static.playgama.com/p-img/pg/flying-robot-transform-car-games/icon/723bf26376c3425496e9cb4438c41fd6?width=448"
+            "https://static.playgama.com/p-img/pg/flying-robot-transform-car-games/preview/634576bf498046d4b2bbc27be602b77e?width=448",
+            "https://static.playgama.com/p-img/pg/flying-robot-transform-car-games/icon/ec9563bcb013430b939e396c4e03735a?width=448"
           ],
           "videos": [
             {
-              "playgama_id": "c071176038524c86a1ff21c8d4a02f47",
+              "playgama_id": "100a7073f49e40e1a46f43caf468f1ba",
               "external_url": "",
               "type": "gameplay"
             }
@@ -9483,8 +10677,8 @@
             "realistic-car"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/d7af4de0712749e9977e5a33247ee6cd?width=448",
-            "https://static.playgama.com/p-img/pg/icon/2b51bacdd1084ea0bc7fa0c2fc5381a7?width=448"
+            "https://static.playgama.com/p-img/pg/drive-crash-sandbox/preview/ef0b6c8878aa4e268266830efc5d98a9?width=448",
+            "https://static.playgama.com/p-img/pg/drive-crash-sandbox/icon/feda4e6b1baf4e43a198050960a12277?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -13957,7 +15151,7 @@
         {
           "id": "123146",
           "slug": "elska",
-          "title": "Elska",
+          "title": "Elska - dog vs zombies! Multiplayer co-op",
           "description": "The world has gone wild—but one dog hasn’t.\n\nElska is a fast-paced, top-down cartoon shooter where you play as a brave, loyal dog named Elska, the only survivor of a mysterious lab explosion that turned all animals into bloodthirsty zombies. With nothing left but instinct, grit, and an experimental power pulsing through her veins, Elska takes the fight to the infected in a desperate mission to save the world.\n\nAfter the accident that unleashed Promethium Kyanite—a powerful energy source gone wrong—the animals Elska once called friends have mutated into savage creatures. Rats, cats, wolves, raccoons, and foxes... now roam the ruins of the lab and beyond, attacking anything in sight. But Elska isn’t running away. She’s loading up.\n\nArmed with unique weapons, unlockable abilities, and canine determination, you’ll face round-based zombie waves across 2 DIFFERENT maps, each more intense than the last.\n\nIn game there are different classes to chose from. Each class has a different bundle of abilities. You can customize your dog and try different accessories with different effects.",
           "howToPlayText": "WASD movement.\n\n12345 To switch guns\n\nLeft click to shoot\n\nMouse to aim\n\nTo use ability it's E/Q/G based on the class",
           "gameURL": "https://playgama.com/export/game/elska?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
@@ -19364,8 +20558,8 @@
             "arcade-car"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-122256/preview/99eaf1f2f057b652de93744751b308b9905c0689fc3e84c814bc48d0d0e548bf?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-122256/icon/7ec3cacb7239bf1b0dd1b2cdde5e43933f9e91dadb426a0fe87c651a14bf5bbb?width=448"
+            "https://static.playgama.com/p-img/pg/city-tuk-tuk-rickshaw-game-auto-games/preview/6683dda4922046e69ae3477f3a22113c?width=448",
+            "https://static.playgama.com/p-img/pg/city-tuk-tuk-rickshaw-game-auto-games/icon/931b4ab4d7714c66ba5b53db33ba63da?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -22131,7 +23325,7 @@
           "id": "121737",
           "slug": "dogs-vs-aliens",
           "title": "Dogs vs Aliens",
-          "description": "Your favorite pets have been kidnapped by evil aliens! Hurry to save them and punish the alien bullies. Evolve to defeat stronger enemies, free new dogs, get unique resources so that your dogs can evolve! Collect all the dog breeds and see how cool they will be! Discover new territories, visit the beach, park, city square and forest!\nGame features:\n- Dog evolution! Your puppies can turn into mega cool animal defenders!\n- Lots of interesting characters and quests. Fascinating plot! Unravel the mystery of the island and complete interesting tasks.\n- A huge number of different alien enemies! Here you will meet many interesting and funny enemies.\n- Mighty Alien Bosses! You are not alone in the park, be ready to fight the Bosses!\n- A large game world with various interesting places! Explore this world.\n- Lots of cute dogs and cats! A wide variety of breeds, from German Shepherds to Huskies and Dobermans!\n\n\nCore Gameplay & Story\n\nQ: What is the game about? What needs to be done?\nA: The game is about controlling a pack of dogs that capture aliens. The aliens want to capture and take away all the pets, and the player must stop them.\n\nQ: Is there a storyline in the game?\nA: Yes, the story unfolds through quests.\n\nQ: What is the unique feature of the game? What can hook players?\nA: It's a fun game with lots of quests and many interesting mechanics.\n\nQ: Are there bosses in the game and how are they different?\nA: They are huge and deal a lot of damage. Capturing them is more challenging, but the rewards are higher.\n\nMechanics & Progression\n\nQ: What currencies are available and what can they be spent on (regular - gold, premium - crystals, etc.)?\nA: There are two main currencies, crystals and coins. Coins are used to buy new pets and upgrades, while crystals speed up progression.\n\nQ: How does leveling up work? What needs to be done to level up faster?\nA: You need to level up and develop your pack of dogs.\n\nEconomy & Customization\n\nQ: Are there in-game purchases? What can be bought and what does it affect? Does paying speed up game progress?\nA: Yes, you can buy No ads, premium dogs, in-game currency, and crystals.\n\nQ: What are some engaging content elements (weapons, vehicles, locations, skills, references to famous franchises, etc.)?\nA: Yes, interesting characters, references to pop culture about aliens.\n\nRetention & Engagement\n\nQ: Are there daily rewards or something similar that encourages players to return?\nA: Yes, plenty of quests and the mechanic of returning aliens.\n\nQ: Is it preferable to play with sound to better immerse oneself in the atmosphere, or will there be difficulties in playing without sound?\nA: No.\n\nQ: Are there achievement systems? What are they and what can be obtained?\nA: Yes, as quests are completed.\n\n",
+          "description": "Your favorite pets have been kidnapped by evil aliens! Hurry to save them and punish the alien bullies. Evolve to defeat stronger enemies, free new dogs, get unique resources so that your dogs can evolve! Collect all the dog breeds and see how cool they will be! Discover new territories, visit the beach, park, city square and forest!\nGame features:\n- Dog evolution! Your puppies can turn into mega cool animal defenders!\n- Lots of interesting characters and quests. Fascinating plot! Unravel the mystery of the island and complete interesting tasks.\n- A huge number of different alien enemies! Here you will meet many interesting and funny enemies.\n- Mighty Alien Bosses! You are not alone in the park, be ready to fight the Bosses!\n- A large game world with various interesting places! Explore this world.\n- Lots of cute dogs and cats! A wide variety of breeds, from German Shepherds to Huskies and Dobermans!",
           "howToPlayText": "To win, you need to save all the pets and send the aliens back to the Moon!\nGet resources and upgrade your dogs. Hand over enemies to the base\nControls:\nPC: WASD - move (or use the mouse), Attack - automatic when approaching the enemy.\nMobile - use your finger to move, Attack - automatic when approaching the enemy.",
           "gameURL": "https://playgama.com/export/game/dogs-vs-aliens?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/dogs-vs-aliens",
@@ -27420,7 +28614,7 @@
             "tactical-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/age-of-heroes/preview/1b5fda5c4aba473eab81266b22cc80cd?width=448",
+            "https://static.playgama.com/p-img/pg/age-of-heroes/preview/1d9390c84c3c4fabb17ec9244032af60?width=448",
             "https://static.playgama.com/p-img/pg/age-of-heroes/icon/cc3d6b873852451a94931332e45e20a9?width=448"
           ],
           "videos": [],
@@ -28109,8 +29303,8 @@
             "search-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-120649/preview/18d507ccdbc630b28dd843a72797eb96b9d091800420cceaf44e6572a50605c0?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-120649/icon/dcc70096180932b2d39cfbbd2b5a4074dda2386371e364163f28260caf927b25?width=448"
+            "https://static.playgama.com/p-img/pg/hidden-objects-island/preview/0a91fe03b31143df861a1eb446028474?width=448",
+            "https://static.playgama.com/p-img/pg/hidden-objects-island/icon/c0fb39a37f7440e4a4e745b6e8d877c5?width=448"
           ],
           "videos": [
             {
@@ -29128,8 +30322,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-120489/preview/2fcf9952c914fbd39bb3dac32883db55824daddd9a6af279239fcb26f7dcf147?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-120489/icon/499e58e1745f8710d7f7f91f1a293e2c5a33a6f010ab4bf5a11cd92a855f1dfe?width=448"
+            "https://static.playgama.com/p-img/pg/sheep-escape-farm-sorting-challenge/preview/1f6dde917a884a338637e233785ec2ea?width=448",
+            "https://static.playgama.com/p-img/pg/sheep-escape-farm-sorting-challenge/icon/ef242f2d69d041bc8c441eddd8c9b075?width=448"
           ],
           "videos": [
             {
@@ -31710,8 +32904,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-120105/preview/49bc272f9d2d5f89ad59220badd29d42768fa717526419e307f6ac7765104850?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-120105/icon/2892116937c87980a88f57dd1bcb716a4d545b7d09e49a0d781db0c57caff188?width=448"
+            "https://static.playgama.com/p-img/pg/hidden-object-street-of-secrets/preview/c19c590eadbf4f7589d3ecf63e7d02bd?width=448",
+            "https://static.playgama.com/p-img/pg/hidden-object-street-of-secrets/icon/2a108879f486489894de1c7ecbbdbdda?width=448"
           ],
           "videos": [
             {
@@ -39540,8 +40734,8 @@
             "asmr-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-118234/preview/7677efd955fa01164f658f258890fb53c5911ce20ef30d3767efbda19a103a0e?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-118234/icon/48abeb8d7432c2a777bc8dc679d939e9fa33b9fbc344da89be4bdfc62d1b5c92?width=448"
+            "https://static.playgama.com/p-img/pg/pop-them/preview/91099e589f5d4f8089c510cb91c1e17d?width=448",
+            "https://static.playgama.com/p-img/pg/pop-them/icon/caf6da749b6f449d8a01b49d08f24828?width=448"
           ],
           "videos": [
             {
@@ -45536,7 +46730,8 @@
             "matching",
             "brain",
             "classic",
-            "color"
+            "color",
+            "unblock-puzzles"
           ],
           "tags": [
             "casual-games",
@@ -51841,7 +53036,8 @@
             "logic",
             "color",
             "blocks",
-            "mobile"
+            "mobile",
+            "unblock-puzzles"
           ],
           "tags": [
             "relaxing-games",
@@ -51852,8 +53048,8 @@
             "gam-supported-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-115074/preview/8dc5aed4abf4af19981253807da6a3462c2807e3eed8b1e27b4f98f58542ceae?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-115074/icon/c960b9a553f03186790d7988c55d03ffdebb9dac3e3a7b82be5f305e4089b6c8?width=448"
+            "https://static.playgama.com/p-img/pg/coffee-color-blocks/preview/18c2fd56f7c54a00a993ea23442d3ed1?width=448",
+            "https://static.playgama.com/p-img/pg/coffee-color-blocks/icon/3801202be5a74648a768f2a0642e7870?width=448"
           ],
           "videos": [
             {
@@ -52389,7 +53585,8 @@
             "puzzle",
             "bus",
             "parking",
-            "mobile"
+            "mobile",
+            "unblock-puzzles"
           ],
           "tags": [
             "brain-training-games",
@@ -52399,8 +53596,8 @@
             "color-matching-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-114940/preview/4d6cf4f521e5caca69b6880cfb43c49642bbd18b8ee661f53276a37fc5d72769?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-114940/icon/7b544982f16aafc1e4be27a4045a0d987e9687a47341ceb1d27cfdef8ae18cbe?width=448"
+            "https://static.playgama.com/p-img/pg/bus-parking-out/preview/c18fd9f188204f11a1dfafe32badd4f5?width=448",
+            "https://static.playgama.com/p-img/pg/bus-parking-out/icon/89ee97a385724340a8dd84d189552e56?width=448"
           ],
           "videos": [
             {
@@ -66853,15 +68050,16 @@
             "skill",
             "car",
             "parking",
-            "logic"
+            "logic",
+            "unblock-puzzles"
           ],
           "tags": [
             "brain-training-games",
             "challenge-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/backfill/game-111623/preview/553087d12d652926bafccd29e90c3b7c263ab2016c38b3cd789ea1e90e50e18a?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-111623/icon/bf7186541ad5e994805201afab351ea61da5e9c0b63541357b788f5d3ce12768?width=448"
+            "https://static.playgama.com/p-img/pg/car-parking-order/preview/e5702863d08744f1888cae5447c591eb?width=448",
+            "https://static.playgama.com/p-img/pg/car-parking-order/icon/db8bb6d3b7bc4d79bc9c7d0e4d61ad01?width=448"
           ],
           "videos": [
             {
@@ -97868,7 +99066,7 @@
           "id": "44",
           "slug": "deadly-descent",
           "title": "Deadly Descent",
-          "description": "Drive your car down the mountain and get to the end of the track in one piece!\n\"Deadly Descent\" is a fascinating car simulator",
+          "description": "Drive your car down the mountain and get to the end of the track in one piece!\n\"Deadly Descent\" is a fascinating car simulator.",
           "howToPlayText": "\"Deadly Descent\" is a simulator of driving down a mountain by car. You need to get to the finish line.. The difficulty is that there are a large number of obstacles on the track, a collision with which will destroy your car, so you should drive very carefully.\n\nThis driving simulator is for those who enjoy different types of car destruction. Now you can complete them on your phone or computer completely free of charge.\n\nThe game features destructible cars and realistic driving simulation. Despite the well-developed physics and realistic graphics, the game does not require many resources from the device and will give you a realistic driving experience on any device.\n\nCompete with other players! Each unique track has a table of records, where each player automatically records his best result - the maximum distance that your car was able to travel on the track.\n\nStart playing now!",
           "gameURL": "https://deadlydescent.net/export?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/deadly-descent",
@@ -97927,7 +99125,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://deadlydescent.net/export?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
