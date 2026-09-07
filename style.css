@@ -270,9 +270,76 @@ padding: 5px; }
 
 /* موبايل */
 @media (max-width: 640px) {
- .nav-controls button span { display: none; }
  .iframe-space { height: 60vh; min-height: 300px; }
  .scroll-btn { display: none !important;}
  header { gap: 5px;}
  #resume-banner { flex-direction: column; align-items: flex-start; gap: 8px; padding: 6px 10px;}
+ 
 }
+
+/* ناف بار متجاوب بدء */
+#logo {
+    width: 25px;
+}
+
+.logo {
+    font-size: 25px;
+}
+
+.menudiv {
+    display: none;
+
+}
+
+@media (max-width: 800px) {
+    .header {
+        padding: 0 3rem;
+        position: relative;
+
+    }
+    .fa-xmark {
+        color: red !important;
+    }
+    .fa-bars {
+        color: #2563eb !important;
+    }
+    .menudiv {
+        display: block;
+        cursor: pointer;
+        font-size: 25px;
+        width: 45px;
+        height: 45px;
+        position: relative;
+    }
+    .menudiv i {
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        width: max-content;
+        height: max-content;
+        opacity: 0;
+
+        transition: 0.3s ease;
+    }
+    .menudiv i.active {
+        opacity: 1;
+        transform: rotate(180deg);
+    }
+    .navbar {
+        position: absolute;
+        background-color: rgba(0, 0, 0, 0.7);
+        top: 80px;
+        left: 0;
+        width: 100%;
+        padding: 0 3rem;
+        transition: 0.3s ease;
+        opacity: 0;
+    }
+    .navbar.active {
+        opacity: 1;
+    }
+    .nav-controls {
+        display: grid;
+    }
+}
+/* ناف بار متجاوب نهايه */
