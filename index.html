@@ -59,17 +59,17 @@
 <body>
   <div id="google_translate_element" style="display: none"></div>
 
-  <header class="header">
-    <a href="#" class="logo">FO.Games<img id="icon-logo" src="./icon.png" alt="icon" /></a>
-        <div class="menudiv">
-          <i class="fa-solid fa-bars active"></i>
-          <i class="fa-solid fa-xmark"></i>
-        </div>
-        <nav class="navbar" style="display: flex;">
-    <div class="search-box">
+  <header class="header" dir="ltr">
+    <a href="#" class="logo"><img id="icon-logo" src="./icon.png" alt="icon" />FO.Games</a>
+     <div class="search-box">
       <i class="fa-solid fa-magnifying-glass"></i>
       <input type="text" id="search-input" placeholder="ابحث عن لعبتك المفضلة..." />
-    </div>
+     </div>
+     <div class="menudiv">
+      <i class="fa-solid fa-bars active"></i>
+      <i class="fa-solid fa-xmark"></i>
+     </div>
+     <nav class="navbar" style="display: flex;" dir="auto">
       <div class="nav-controls">
         <button id="btn-random" onclick="playRandomGame()">
           <i class="fa-solid fa-dice"></i> <span>جرب حظك</span>
@@ -94,7 +94,7 @@
           <i class="fa-solid fa-download"></i> <span>تثبيت</span>
         </button>
       </div>
-    </nav>
+     </nav>
   </header>
 
   <div class="generic-modal" id="translateModal">
@@ -152,7 +152,7 @@
       <i class="fa-solid fa-chevron-right"></i>
     </button>
   </div>
-
+  
   <div class="filter-tabs">
     <div class="filter-tab active" data-filter="all">الكل</div>
     <div class="filter-tab" data-filter="popular">الأكثر شعبية</div>
