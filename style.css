@@ -38,13 +38,13 @@ header { background-color: #1e293b; padding: 12px 20px; display: flex; align-ite
 
 #resume-banner { background: #1e293b; border: 1px solid #3b82f6; margin: 10px 20px; padding: 12px 20px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; }
 .genres-wrapper { position: relative; display: flex; align-items: center; margin: 15px 20px; }
-.genres-bar { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; scroll-behavior: smooth; width: 100%; padding: 5px 0; }
+.genres-bar { display: grid; gap: 5px; overflow-x: auto; scrollbar-width: none; scroll-behavior: smooth; width: 250px; padding: inherit; position: fixed; left: 0; top: 100px; max-height: calc(100vh - 100px); overflow-y: auto; overscroll-behavior: contain; background-color: rgba(0, 0, 0, 0.7); backdrop-filter: blur(5px); border-radius: 8px; transition: transform 0.25s ease-in-out;}
 .genres-bar::-webkit-scrollbar { display: none; }
 .genre-chip { padding: 6px 16px!important; background: #1e293b!important; color: #cbd5e1!important; white-space: nowrap; font-size: 13px!important; }
 .genre-chip.active,.genre-chip:hover { background: #38bdf8!important; color: #0f172a!important; }
 .scroll-btn { background: #1e293b!important; color: #fff!important; padding: 8px 12px!important; z-index: 10; }
 .scroll-left { left: 0; }.scroll-right { right: 0; }
-.filter-tabs { display: flex; gap: 10px; margin: 0 20px 20px 20px; overflow-x: auto; scrollbar-width: none; }
+.filter-tabs { display: flex; gap: 10px; margin-right: 20px; overflow-x: auto; scrollbar-width: none; }
 .filter-tabs::-webkit-scrollbar { display: none; }
 .filter-tab { padding: 8px 16px!important; background: #1e293b!important; color: #cbd5e1!important; font-size: 13px!important; white-space: nowrap; }
 .filter-tab.active,.filter-tab:hover { background: #2563eb!important; color: #fff!important; }
@@ -290,14 +290,17 @@ padding: 5px; }
     display: none !important; 
 }
 
+#xmark {
+    color: red !important;
+}
+
+#xmark2 {
+    color: red !important;
+}
+
 @media (max-width: 900px) {
     .header {
         padding: 0 20px;
-        position: relative;
-
-    }
-    .fa-xmark {
-        color: red !important;
     }
     .fa-bars {
         color: #2563eb !important;
@@ -330,16 +333,68 @@ padding: 5px; }
         top: 47px;
         left: 0;
         width: 100%;
-        padding: 10px 20px;
+        padding: inherit;
         transition: 0.3s ease;
         opacity: 0;
+        pointer-events: none;
         display: flex;
     }
     .navbar.active {
         opacity: 1;
+        pointer-events: auto;
     }
     .nav-controls {
         display: grid;
+        width: stretch;
     }
 }
 /* ناف بار متجاوب نهايه */
+/* home بدايه */
+#filter {
+    display: flex;
+    top: 10px;
+    padding: 0 20px;
+    position: relative;
+}
+#home_font {
+        display: block !important;
+        cursor: pointer;
+        font-size: 25px;
+        width: 45px;
+        height: 45px;
+        position: relative;
+}
+#home_font i {
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        width: max-content;
+        height: max-content;
+        opacity: 0;
+
+        transition: 0.3s ease;
+}
+#home_font i.active {
+    opacity: 1;
+    transform: rotate(360deg);
+}
+#home_font i.active #xmark2 {
+    transform: rotate(180deg);
+}
+#home {
+    position: absolute;
+    top: 47px;
+    left: 0;
+    width: 100%;
+    z-index: 99999;
+    padding: inherit;
+    transition: 0.3s ease;
+    opacity: 0;
+    pointer-events: none;
+    display: flex;
+}
+#home.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+/* home نهايه */

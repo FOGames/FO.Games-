@@ -67,9 +67,9 @@
      </div>
      <div class="menudiv">
       <i class="fa-solid fa-bars active"></i>
-      <i class="fa-solid fa-xmark"></i>
+      <i class="fa-solid fa-xmark" id="xmark"></i>
      </div>
-     <nav class="navbar" style="display: flex;" dir="auto">
+     <nav class="navbar" style="display: flex;" dir="ltr">
       <div class="nav-controls">
         <button id="btn-random" onclick="playRandomGame()">
           <i class="fa-solid fa-dice"></i> <span>جرب حظك</span>
@@ -96,6 +96,28 @@
       </div>
      </nav>
   </header>
+  <section id="filter" dir="rtl">
+    <div id="home_font">
+      <i class="fa-solid fa-house active" id="house"></i>
+      <i class="fa-solid fa-xmark" id="xmark2"></i>
+    </div>
+      <div class="filter-tabs">
+    <div class="filter-tab active" data-filter="all">الكل</div>
+    <div class="filter-tab" data-filter="popular">الأكثر شعبية</div>
+    <div class="filter-tab" data-filter="new">جديد</div>
+    <div class="filter-tab" data-filter="played"><i class="fa-solid fa-clock-rotate-left"></i>لعبتها</div>
+    <div class="filter-tab" data-filter="favorites"><i class="fa-solid fa-heart"></i>المفضلة</div>
+    <div class="filter-tab" data-filter="desktop">
+      <i class="fa-solid fa-desktop"></i> كمبيوتر
+    </div>
+    <div class="filter-tab" data-filter="mobile">
+      <i class="fa-solid fa-mobile-screen"></i> الهاتف
+    </div>
+  </div>
+    <div id="home">
+    <div class="genres-bar" id="genres-container"></div>
+    </div>
+  </section>
 
   <div class="generic-modal" id="translateModal">
     <div class="modal-content text-center max-w-translate">
@@ -143,29 +165,28 @@
     </button>
   </div>
 
-  <div class="genres-wrapper">
+  <div class="genres-wrapper" style="display: none;">/////////////
     <button class="scroll-btn scroll-left" id="scrollLeft">
       <i class="fa-solid fa-chevron-left"></i>
     </button>
-    <div class="genres-bar" id="genres-container"></div>
     <button class="scroll-btn scroll-right" id="scrollRight">
       <i class="fa-solid fa-chevron-right"></i>
     </button>
   </div>
   
-  <div class="filter-tabs">
+  <!-- <div class="filter-tabs">
     <div class="filter-tab active" data-filter="all">الكل</div>
     <div class="filter-tab" data-filter="popular">الأكثر شعبية</div>
     <div class="filter-tab" data-filter="new">جديد</div>
-    <div class="filter-tab" data-filter="played">لعبتها</div>
-    <div class="filter-tab" data-filter="favorites">المفضلة</div>
+    <div class="filter-tab" data-filter="played"><i class="fa-solid fa-clock-rotate-left"></i>لعبتها</div>
+    <div class="filter-tab" data-filter="favorites"><i class="fa-solid fa-heart"></i>المفضلة</div>
     <div class="filter-tab" data-filter="desktop">
       <i class="fa-solid fa-desktop"></i> كمبيوتر
     </div>
     <div class="filter-tab" data-filter="mobile">
       <i class="fa-solid fa-mobile-screen"></i> الهاتف
     </div>
-  </div>
+  </div> -->
 
   <div id="page-404" style="display: none">
     <h1>404</h1>

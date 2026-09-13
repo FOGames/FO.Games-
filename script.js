@@ -299,7 +299,7 @@ function toggleFavCurrent() {
 }
 
 function playRandomGame() { if(rawGames.length === 0) return; const randomIndex = Math.floor(Math.random() * rawGames.length); openGame(rawGames[randomIndex]); }
-function shareCurrentGame() { if(!currentGame) return; const url = window.location.href.split('#')[0] + `#game=${currentGame.id}`; if (navigator.share) navigator.share({ title: currentGame.title, text: `العب ${currentGame.title} على FO.Games!`, url: url }); else navigator.clipboard.writeText(url).then(()=>alert('تم نسخ الرابط!')); }
+function shareCurrentGame() { if(!currentGame) return; const url = window.location.href.split('#')[0] + `#game=${currentGame.id}`; if (navigator.share) navigator.share({ title: currentGame.title, text: `I play ${currentGame.title} On FO.Games!`, url: url }); else navigator.clipboard.writeText(url).then(()=>alert('تم نسخ الرابط!')); }
 function toggleGameQRCode() { const container = document.getElementById('qr-container'); if(container.style.display === 'block') container.style.display = 'none'; else { container.style.display = 'block'; document.getElementById('qrcode').innerHTML = ''; const url = window.location.href.split('#')[0] + `#game=${currentGame.id}`; new QRCode(document.getElementById("qrcode"), { text: url, width: 128, height: 128 }); } }
 function toggleTheme() { document.body.classList.toggle('light-theme'); const icon = document.getElementById('theme-icon'); if(document.body.classList.contains('light-theme')) icon.className = 'fa-solid fa-sun'; else icon.className = 'fa-solid fa-moon'; }
 function toggleKidsMode() { isKidsMode =!isKidsMode; document.getElementById('kids-label').innerText = isKidsMode? "الأطفال: مفعل" : "الأطفال: إيقاف"; applyFilters(); }
@@ -331,6 +331,20 @@ menudiv.addEventListener("click", () => {
     navbar.classList.toggle("active");
 });
 // ناف بار متجاوب نهايه
+
+// home بدايه
+const home = document.querySelector("#home");
+const bars2 = document.querySelector(".fa-house");
+const xmark2 = document.querySelector("#xmark2");
+const home_font = document.querySelector("#home_font");
+
+home_font.addEventListener("click", () => {
+    bars2.classList.toggle("active");
+    xmark2.classList.toggle("active");
+    home.classList.toggle("active");
+});
+// home نهايه
+
 document.getElementById('btn-fullscreen').onclick=()=>{ const el=document.getElementById('iframe-container'); if(!document.fullscreenElement) el.requestFullscreen().catch(()=>{}); else document.exitFullscreen(); };
 function setupScrollButtons(){ const bar = document.getElementById('genres-container'); document.getElementById('scrollLeft').onclick = () => bar.scrollBy({left: 300, behavior:'smooth'}); document.getElementById('scrollRight').onclick = () => bar.scrollBy({left: -300, behavior:'smooth'}); }
 function isFavorite(id){ return JSON.parse(localStorage.getItem('favorites')||'[]').includes(id); }
