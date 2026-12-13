@@ -1191,6 +1191,73 @@ header {
   background: #374151 !important;
 }
 
+.shortcut-modal-content {
+  position: relative;
+  max-width: 470px;
+  padding: 22px;
+  text-align: start;
+}
+
+.shortcut-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px !important;
+  height: 32px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: #94a3b8 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.shortcut-preview-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-inline-end: 28px;
+}
+
+.shortcut-preview-row img {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: #0f172a;
+  border: 1px solid rgba(125, 211, 252, 0.35);
+}
+
+.shortcut-preview-row h3 {
+  color: #38bdf8;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.shortcut-game-name {
+  margin-top: 3px;
+  color: #f8fafc;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.shortcut-instructions {
+  margin: 8px 0 18px;
+  padding-inline-start: 24px;
+  color: #cbd5e1;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.shortcut-instructions li { padding-inline-start: 4px; margin-bottom: 5px; }
+
+.shortcut-modal-actions {
+  display: grid;
+  gap: 8px;
+}
+
+body.light-theme .shortcut-game-name,
+body.light-theme .shortcut-instructions { color: #334155; }
+
 .qr-box {
   display: flex;
   justify-content: center;

@@ -235,6 +235,9 @@
         <button class="modal-icon-btn" id="btn-qr" onclick="toggleGameQRCode()" title="QR Code">
           <i class="fa-solid fa-qrcode"></i>
         </button>
+        <button class="modal-icon-btn" id="btn-shortcut" onclick="openShortcutModal()" title="Create Game Shortcut" aria-label="Create Game Shortcut">
+          <i class="fa-solid fa-house-circle-plus"></i>
+        </button>
         <button class="modal-icon-btn" id="btn-fullscreen" title="Fullscreen">
           <i class="fa-solid fa-expand"></i>
         </button>
@@ -294,6 +297,26 @@
     </div>
   </div>
 
+  <!-- نافذة إضافة اختصار للعبة الحالية -->
+  <div class="generic-modal" id="shortcutModal" style="display: none" role="dialog" aria-modal="true" aria-labelledby="shortcut-modal-title">
+    <div class="modal-content shortcut-modal-content">
+      <button class="shortcut-modal-close" onclick="closeShortcutModal()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="shortcut-preview-row">
+        <img id="shortcut-game-image" src="./icon.png" alt="" />
+        <div>
+          <h3 id="shortcut-modal-title">Create Game Shortcut</h3>
+          <p id="shortcut-game-name" class="shortcut-game-name"></p>
+        </div>
+      </div>
+      <p id="shortcut-modal-lead" class="modal-subtext"></p>
+      <ol id="shortcut-instructions" class="shortcut-instructions"></ol>
+      <div class="shortcut-modal-actions">
+        <button id="btn-copy-game-link" class="hero-primary" onclick="copyCurrentGameLink()"><i class="fa-solid fa-link"></i> Copy Direct Game Link</button>
+        <button class="btn-modal-close" onclick="closeShortcutModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
   <!-- نافذة معلومات التذييل -->
   <div class="generic-modal" id="infoModal" style="display: none">
     <div class="modal-content">
@@ -311,6 +334,7 @@
       <a href="#" onclick="openFooterInfo('about'); return false;">About Us</a>
       <a href="#" onclick="openFooterInfo('contact'); return false;">Contact Us</a>
       <a href="#" onclick="openFooterInfo('privacy'); return false;">Privacy Policy</a>
+      <a href="#" onclick="openFooterInfo('help'); return false;">Help / Instructions</a>
     </div>
     <p>© 2026 FO.Games - All Rights Reserved</p>
   </footer>
@@ -327,7 +351,7 @@
         <p id="tutorial-text">Let's take a quick tour to show you around the platform features.</p>
       </div>
       <div class="tutorial-footer">
-        <span id="tutorial-step-counter" aria-live="polite">1 / 14</span>
+        <span id="tutorial-step-counter" aria-live="polite">1 / 15</span>
         <div class="tutorial-buttons">
           <button id="tutorial-prev" onclick="prevTutorialStep()"><i class="fa-solid fa-arrow-left"></i> السابق | Prev</button>
           <button id="tutorial-next" onclick="nextTutorialStep()">التالي | Next <i class="fa-solid fa-arrow-right"></i></button>

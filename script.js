@@ -21,6 +21,70 @@ let detailsLoaded = false;
 let detailsById = new Map();
 let qrLoadPromise = null;
 
+const SITE_BASE_URL = 'https://fogames.github.io/FO.Games/';
+const defaultMetadata = {
+  title: document.title,
+  iconHrefs: Array.from(document.querySelectorAll('link[rel~="icon"]')).map(link => ({ link, href: link.getAttribute('href') })),
+  appleIcon: document.querySelector('link[rel="apple-touch-icon"]'),
+  appleHref: document.querySelector('link[rel="apple-touch-icon"]')?.getAttribute('href') || './apple-touch-icon.png',
+  manifest: document.querySelector('link[rel="manifest"]'),
+  manifestHref: document.querySelector('link[rel="manifest"]')?.getAttribute('href') || 'manifest.json'
+};
+let dynamicManifestUrl = null;
+
+function getGameImage(game) {
+  return game?.images?.[1] || game?.images?.[0] || game?.image || './icon.png';
+}
+
+function setLinkHref(link, href) {
+  if (link) link.setAttribute('href', href);
+}
+
+function updateGameMetadata(game) {
+  if (!game) return;
+  const title = `${game.title || 'Game'} - FO.Games`;
+  const image = getGameImage(game);
+  const gameUrl = `${SITE_BASE_URL}#game=${encodeURIComponent(game.id)}`;
+  document.title = title;
+  defaultMetadata.iconHrefs.forEach(({ link }) => setLinkHref(link, image));
+  setLinkHref(defaultMetadata.appleIcon, image);
+  if (dynamicManifestUrl) URL.revokeObjectURL(dynamicManifestUrl);
+  const manifest = {
+    name: game.title || 'FO.Games',
+    short_name: game.title || 'FO.Games',
+    start_url: gameUrl,
+    scope: SITE_BASE_URL,
+    display: 'standalone',
+    background_color: '#0b1426',
+    theme_color: '#374151',
+    icons: [{ src: image, sizes: '512x512', type: 'image/png', purpose: 'any maskable' }]
+  };
+  dynamicManifestUrl = URL.createObjectURL(new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' }));
+  setLinkHref(defaultMetadata.manifest, dynamicManifestUrl);
+  const preload = new Image();
+  preload.onerror = () => {
+    defaultMetadata.iconHrefs.forEach(({ link }) => setLinkHref(link, './favicon.ico'));
+    setLinkHref(defaultMetadata.appleIcon, defaultMetadata.appleHref);
+    setLinkHref(defaultMetadata.manifest, defaultMetadata.manifestHref);
+    if (dynamicManifestUrl) {
+      URL.revokeObjectURL(dynamicManifestUrl);
+      dynamicManifestUrl = null;
+    }
+  };
+  preload.src = image;
+}
+
+function restoreDefaultMetadata() {
+  document.title = defaultMetadata.title;
+  defaultMetadata.iconHrefs.forEach(({ link, href }) => setLinkHref(link, href));
+  setLinkHref(defaultMetadata.appleIcon, defaultMetadata.appleHref);
+  setLinkHref(defaultMetadata.manifest, defaultMetadata.manifestHref);
+  if (dynamicManifestUrl) {
+    URL.revokeObjectURL(dynamicManifestUrl);
+    dynamicManifestUrl = null;
+  }
+}
+
 const INDEX_FILES = { all: 'games.json', new: 'new.json' };
 
 function normalizeIndexGame(game, isNew, index) {
@@ -323,8 +387,73 @@ function openFooterInfo(type) {
   } else if (type === 'privacy') {
     title.innerText = 'Privacy Policy';
     text.innerText = 'We value and protect your privacy.';
+  } else if (type === 'help') {
+    const lang = localStorage.getItem('fo_lang') || 'en';
+    const help = {
+      ar: ['المساعدة والتعليمات', 'يمكنك فتح أي لعبة ثم الضغط على زر المنزل مع علامة الجمع لإنشاء اختصار خاص بها. إذا لم يظهر التثبيت تلقائيًا، افتح قائمة المتصفح واختر إضافة إلى الشاشة الرئيسية.'],
+      en: ['Help / Instructions', 'Open any game and tap the home-plus button to create a shortcut with that game’s own icon. If installation is not offered automatically, open your browser menu and choose Add to Home screen.'],
+      fr: ['Aide / Instructions', 'Ouvrez un jeu puis appuyez sur le bouton maison-plus pour créer un raccourci avec son icône. Sinon, ouvrez le menu du navigateur et choisissez Ajouter à l’écran d’accueil.'],
+      de: ['Hilfe / Anleitung', 'Öffne ein Spiel und tippe auf das Haus-Plus-Symbol, um einen eigenen Shortcut zu erstellen. Falls die Installation nicht automatisch angeboten wird, öffne das Browsermenü und wähle Zum Startbildschirm hinzufügen.'],
+      es: ['Ayuda / Instrucciones', 'Abre un juego y toca el botón de casa con más para crear un acceso directo con su propio icono. Si no aparece la instalación, abre el menú del navegador y elige Añadir a pantalla de inicio.'],
+      ru: ['Помощь / Инструкции', 'Откройте игру и нажмите кнопку домика с плюсом, чтобы создать ярлык с её значком. Если установка не предлагается автоматически, откройте меню браузера и выберите Добавить на главный экран.']
+    }[lang] || null;
+    title.innerText = help?.[0] || 'Help / Instructions';
+    text.innerText = help?.[1] || 'Open a game and use the home-plus button to create a shortcut.';
   }
   modal.style.display = 'flex';
+}
+
+const shortcutCopy = {
+  ar: { title: 'إنشاء اختصار للعبة', lead: 'أضف اللعبة إلى الشاشة الرئيسية للوصول إليها بنقرة واحدة وبأيقونتها الخاصة.', steps: ['اضغط على قائمة المتصفح (⋮) في Android أو زر المشاركة في iPhone / iPad.', 'اختر «إضافة إلى الشاشة الرئيسية» أو «Add to Home Screen».', 'أكد الإضافة؛ سيظهر اختصار اللعبة بعنوانها وصورتها.'], copy: 'نسخ رابط اللعبة المباشر', close: 'إغلاق' },
+  en: { title: 'Create Game Shortcut', lead: 'Add this game to your home screen for one-tap access with its own icon.', steps: ['Tap your browser menu (⋮) on Android, or the Share button on iPhone / iPad.', 'Choose “Add to Home Screen”.', 'Confirm the action; the game shortcut will appear with its title and image.'], copy: 'Copy Direct Game Link', close: 'Close' },
+  fr: { title: 'Créer un raccourci de jeu', lead: 'Ajoutez ce jeu à votre écran d’accueil pour y accéder en un geste avec sa propre icône.', steps: ['Ouvrez le menu du navigateur (⋮) sur Android, ou le bouton Partager sur iPhone / iPad.', 'Choisissez « Ajouter à l’écran d’accueil ».', 'Confirmez : le raccourci apparaîtra avec le titre et l’image du jeu.'], copy: 'Copier le lien direct', close: 'Fermer' },
+  de: { title: 'Spiel-Shortcut erstellen', lead: 'Füge dieses Spiel mit seinem eigenen Symbol zum Startbildschirm hinzu.', steps: ['Öffne das Browsermenü (⋮) auf Android oder tippe auf Teilen auf iPhone / iPad.', 'Wähle „Zum Startbildschirm hinzufügen“.', 'Bestätige; der Shortcut erscheint mit Titel und Bild des Spiels.'], copy: 'Direkten Spiellink kopieren', close: 'Schließen' },
+  es: { title: 'Crear acceso directo', lead: 'Añade este juego a tu pantalla de inicio para acceder con un toque y su propio icono.', steps: ['Abre el menú del navegador (⋮) en Android o pulsa Compartir en iPhone / iPad.', 'Elige «Añadir a pantalla de inicio».', 'Confirma; aparecerá el acceso directo con el título y la imagen del juego.'], copy: 'Copiar enlace directo', close: 'Cerrar' },
+  ru: { title: 'Создать ярлык игры', lead: 'Добавьте игру на главный экран для запуска одним нажатием с её значком.', steps: ['Откройте меню браузера (⋮) на Android или нажмите «Поделиться» на iPhone / iPad.', 'Выберите «Добавить на главный экран».', 'Подтвердите действие — ярлык появится с названием и изображением игры.'], copy: 'Скопировать ссылку', close: 'Закрыть' }
+};
+
+function getShortcutCopy() { return shortcutCopy[localStorage.getItem('fo_lang') || 'en'] || shortcutCopy.en; }
+
+async function openShortcutModal() {
+  if (!currentGame) return;
+  if (pwaPrompt) {
+    pwaPrompt.prompt();
+    try {
+      const { outcome } = await pwaPrompt.userChoice;
+      if (outcome === 'accepted') { pwaPrompt = null; return; }
+    } catch (error) { console.warn('Install prompt unavailable', error); }
+    pwaPrompt = null;
+  }
+  const copy = getShortcutCopy();
+  const image = getGameImage(currentGame);
+  document.getElementById('shortcut-modal-title').innerText = copy.title;
+  document.getElementById('shortcut-game-name').innerText = currentGame.title;
+  document.getElementById('shortcut-game-image').src = image;
+  document.getElementById('shortcut-game-image').onerror = () => { document.getElementById('shortcut-game-image').src = './icon.png'; };
+  document.getElementById('shortcut-modal-lead').innerText = copy.lead;
+  document.getElementById('shortcut-instructions').innerHTML = copy.steps.map(step => `<li>${step}</li>`).join('');
+  document.getElementById('btn-copy-game-link').innerHTML = `<i class="fa-solid fa-link"></i> ${copy.copy}`;
+  document.querySelector('#shortcutModal .btn-modal-close').innerText = copy.close;
+  document.getElementById('shortcutModal').style.display = 'flex';
+}
+
+function closeShortcutModal() {
+  const modal = document.getElementById('shortcutModal');
+  if (modal) modal.style.display = 'none';
+}
+
+async function copyCurrentGameLink() {
+  if (!currentGame) return;
+  const url = `${SITE_BASE_URL}#game=${encodeURIComponent(currentGame.id)}`;
+  try {
+    await navigator.clipboard.writeText(url);
+    const button = document.getElementById('btn-copy-game-link');
+    const original = button.innerHTML;
+    button.innerHTML = `<i class="fa-solid fa-check"></i> ${getShortcutCopy().copy} ✓`;
+    setTimeout(() => { if (button) button.innerHTML = original; }, 1600);
+  } catch (error) {
+    window.prompt('Copy this game link:', url);
+  }
 }
 
 /* ==================================================
@@ -587,6 +716,7 @@ async function openGame(game, setHash = true) {
   }
   game = getGameById(indexedGame.id) || indexedGame;
   currentGame = game;
+  updateGameMetadata(game);
   game.playCount = (game.playCount || 0) + 1;
   localStorage.setItem(`plays_${game.id}`, game.playCount);
   localStorage.setItem('last_played_game', game.id);
@@ -666,6 +796,9 @@ function closeGameModalUI() {
   if (modal) modal.style.display = 'none';
   const iframe = document.getElementById('gameIframe');
   if (iframe) iframe.src = 'about:blank';
+  closeShortcutModal();
+  restoreDefaultMetadata();
+  currentGame = null;
   document.body.style.overflow = 'auto';
 }
 
@@ -793,6 +926,7 @@ const tutorialSteps = [
   { element: '#btn-fullscreen', title: 'ملء الشاشة | Fullscreen', text: 'داخل اللعبة، اضغط هنا لتكبير منطقة اللعب. | Inside a game, tap here to make the game area fullscreen.' },
   { element: '#btn-share', title: 'مشاركة اللعبة | Share Game', text: 'شارك اللعبة الحالية مع الآخرين. على الهاتف قد تظهر نافذة المشاركة الخاصة بالنظام. | Share the current game. On mobile, the system share sheet may appear.' },
   { element: '#btn-fav-modal', title: 'المفضلة | Favorites', text: 'اضغط على القلب لإضافة اللعبة للمفضلة أو إزالتها منها. | Tap the heart to add or remove the game from Favorites.' },
+  { element: '#btn-shortcut', title: 'اختصار اللعبة | Game Shortcut', text: 'أضف أي لعبة مفضلة مباشرة إلى الشاشة الرئيسية بأيقونتها الخاصة للوصول إليها بنقرة واحدة. | Add any favorite game directly to your phone’s home screen with its own icon for instant one-tap access.' },
   { element: '#btn-tutorial-hint', title: 'زر الشرح | Guide Button', text: 'يمكنك فتح هذا الشرح مرة أخرى من زر Guide في أي وقت. | You can replay this guide anytime using the Guide button.' }
 ];
 
@@ -883,7 +1017,7 @@ function clearTutorialHighlights() {
 }
 
 function isTutorialGameStep(index) {
-  return index >= 10 && index <= 12;
+  return index >= 10 && index <= 13;
 }
 
 function closeTutorialMobileMenu() {
