@@ -21,7 +21,7 @@ let detailsLoaded = false;
 let detailsById = new Map();
 let qrLoadPromise = null;
 
-const SITE_BASE_URL = 'https://fogames.github.io/FO.Games/';
+const SITE_BASE_URL = 'https://fogames.github.io/FO.Games-/';
 const defaultMetadata = {
   title: document.title,
   iconHrefs: Array.from(document.querySelectorAll('link[rel~="icon"]')).map(link => ({ link, href: link.getAttribute('href') })),
