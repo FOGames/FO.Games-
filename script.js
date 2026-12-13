@@ -50,6 +50,7 @@ function updateGameMetadata(game) {
   setLinkHref(defaultMetadata.appleIcon, image);
   if (dynamicManifestUrl) URL.revokeObjectURL(dynamicManifestUrl);
   const manifest = {
+    id: gameUrl,
     name: game.title || 'FO.Games',
     short_name: game.title || 'FO.Games',
     start_url: gameUrl,
@@ -225,14 +226,14 @@ if ('serviceWorker' in navigator) {
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   pwaPrompt = e;
+  // لا نعرض نافذة ولا نبدأ تثبيتًا هنا؛ التثبيت يبدأ فقط من زر اللعبة.
   const btnInstall = document.getElementById('btn-install');
-  if (btnInstall && !isStandalone()) {
-    btnInstall.style.display = 'inline-flex';
-  }
+  if (btnInstall) btnInstall.style.display = 'none';
 });
 
 window.addEventListener('appinstalled', () => {
   pwaPrompt = null;
+  closeShortcutModal();
   const btnInstall = document.getElementById('btn-install');
   if (btnInstall) btnInstall.classList.add('installed');
 });
@@ -244,6 +245,7 @@ function isStandalone() {
 function setupPWAInstallButton() {
   const btnInstall = document.getElementById('btn-install');
   if (!btnInstall) return;
+  btnInstall.style.display = 'none';
   if (isStandalone()) {
     btnInstall.classList.add('installed');
     return;
@@ -414,8 +416,18 @@ const shortcutCopy = {
 
 function getShortcutCopy() { return shortcutCopy[localStorage.getItem('fo_lang') || 'en'] || shortcutCopy.en; }
 
+function getShortcutTargetGame() {
+  if (currentGame) return currentGame;
+  const id = window.location.hash.match(/#game=([^&]+)/)?.[1];
+  return id ? getGameById(decodeURIComponent(id)) : null;
+}
+
 async function openShortcutModal() {
-  if (!currentGame) return;
+  const game = getShortcutTargetGame();
+  if (!game) {
+    document.getElementById('shortcutModal').style.display = 'flex';
+    return;
+  }
   if (pwaPrompt) {
     const promptEvent = pwaPrompt;
     pwaPrompt = null;
@@ -429,9 +441,9 @@ async function openShortcutModal() {
   }
 
   const copy = getShortcutCopy();
-  const image = getGameImage(currentGame);
+  const image = getGameImage(game);
   document.getElementById('shortcut-modal-title').innerText = copy.title;
-  document.getElementById('shortcut-game-name').innerText = currentGame.title;
+  document.getElementById('shortcut-game-name').innerText = game.title;
   document.getElementById('shortcut-game-image').src = image;
   document.getElementById('shortcut-game-image').onerror = () => { document.getElementById('shortcut-game-image').src = './icon.png'; };
   document.getElementById('shortcut-modal-lead').innerText = copy.lead;
@@ -448,8 +460,9 @@ function closeShortcutModal() {
 }
 
 async function copyCurrentGameLink() {
-  if (!currentGame) return;
-  const url = `${SITE_BASE_URL}#game=${encodeURIComponent(currentGame.id)}`;
+  const game = getShortcutTargetGame();
+  if (!game) return;
+  const url = `${SITE_BASE_URL}#game=${encodeURIComponent(game.id)}`;
   try {
     await navigator.clipboard.writeText(url);
     const button = document.getElementById('btn-copy-game-link');
