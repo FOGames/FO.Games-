@@ -757,6 +757,22 @@ header {
   border-color: #38bdf8 !important;
 }
 
+.shortcut-btn {
+  position: relative;
+}
+
+.shortcut-btn .shortcut-plus {
+  position: absolute;
+  right: 5px;
+  bottom: 3px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #38bdf8;
+  color: #0f172a;
+  font: 700 13px/13px Arial, sans-serif;
+}
+
 .modal-icon-btn.active,
 #btn-fav-modal.active {
   color: #ef4444 !important;

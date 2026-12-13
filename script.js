@@ -417,13 +417,17 @@ function getShortcutCopy() { return shortcutCopy[localStorage.getItem('fo_lang')
 async function openShortcutModal() {
   if (!currentGame) return;
   if (pwaPrompt) {
-    pwaPrompt.prompt();
-    try {
-      const { outcome } = await pwaPrompt.userChoice;
-      if (outcome === 'accepted') { pwaPrompt = null; return; }
-    } catch (error) { console.warn('Install prompt unavailable', error); }
+    const promptEvent = pwaPrompt;
     pwaPrompt = null;
+    try {
+      promptEvent.prompt();
+      const { outcome } = await promptEvent.userChoice;
+      if (outcome === 'accepted') return;
+    } catch (error) {
+      console.warn('Install prompt unavailable', error);
+    }
   }
+
   const copy = getShortcutCopy();
   const image = getGameImage(currentGame);
   document.getElementById('shortcut-modal-title').innerText = copy.title;
@@ -435,6 +439,7 @@ async function openShortcutModal() {
   document.getElementById('btn-copy-game-link').innerHTML = `<i class="fa-solid fa-link"></i> ${copy.copy}`;
   document.querySelector('#shortcutModal .btn-modal-close').innerText = copy.close;
   document.getElementById('shortcutModal').style.display = 'flex';
+
 }
 
 function closeShortcutModal() {
@@ -926,7 +931,7 @@ const tutorialSteps = [
   { element: '#btn-fullscreen', title: 'ملء الشاشة | Fullscreen', text: 'داخل اللعبة، اضغط هنا لتكبير منطقة اللعب. | Inside a game, tap here to make the game area fullscreen.' },
   { element: '#btn-share', title: 'مشاركة اللعبة | Share Game', text: 'شارك اللعبة الحالية مع الآخرين. على الهاتف قد تظهر نافذة المشاركة الخاصة بالنظام. | Share the current game. On mobile, the system share sheet may appear.' },
   { element: '#btn-fav-modal', title: 'المفضلة | Favorites', text: 'اضغط على القلب لإضافة اللعبة للمفضلة أو إزالتها منها. | Tap the heart to add or remove the game from Favorites.' },
-  { element: '#btn-shortcut', title: 'اختصار اللعبة | Game Shortcut', text: 'أضف أي لعبة مفضلة مباشرة إلى الشاشة الرئيسية بأيقونتها الخاصة للوصول إليها بنقرة واحدة. | Add any favorite game directly to your phone’s home screen with its own icon for instant one-tap access.' },
+  { element: '#btn-shortcut', title: 'تنزيل اختصار اللعبة | Download Game Shortcut', text: 'اضغط زر التنزيل لإنشاء اختصار لهذه اللعبة على الشاشة الرئيسية باسمها وصورتها. إذا لم يدعم المتصفح التثبيت المباشر، ستظهر تعليمات الإضافة من قائمة المتصفح. | Tap the download button to create a home-screen shortcut with this game’s name and image. If direct installation is unavailable, instructions will show you how to add it from the browser menu.' },
   { element: '#btn-tutorial-hint', title: 'زر الشرح | Guide Button', text: 'يمكنك فتح هذا الشرح مرة أخرى من زر Guide في أي وقت. | You can replay this guide anytime using the Guide button.' }
 ];
 
