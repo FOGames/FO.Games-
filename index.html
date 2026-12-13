@@ -9,16 +9,16 @@
   <!-- Open Graph Meta Tags -->
   <meta property="og:site_name" content="FO.Games" />
   <meta property="og:title" content="FO.Games | Free Online Games - Play instantly without registration" />
-  <meta property="og:image" content="https://fogames.github.io/FO.Games-/android-chrome-512x512.png" />
-  <meta name="twitter:image" content="https://fogames.github.io/FO.Games-/android-chrome-512x512.png" />
+  <meta property="og:image" content="https://fogames.github.io/FO.Games/android-chrome-512x512.png" />
+  <meta name="twitter:image" content="https://fogames.github.io/FO.Games/android-chrome-512x512.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="description" content="Play thousands of free online games instantly. No download required. Enjoy action, racing, puzzle, sports, and more on FO.Games." />
 
   <!-- Favicon & Icons -->
-  <link rel="icon" href="/FO.Games-/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/FO.Games-/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/FO.Games-/favicon-16x16.png" />
-  <link rel="apple-touch-icon" href="/FO.Games-/apple-touch-icon.png" />
+  <link rel="icon" href="/FO.Games/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/FO.Games/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/FO.Games/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="/FO.Games/apple-touch-icon.png" />
   <link rel="manifest" href="manifest.json" />
 
   <!-- Fonts & Icons -->
@@ -41,12 +41,12 @@
       "@type": "WebSite",
       "name": "FO.Games",
       "alternateName": "FO Games",
-      "url": "https://fogames.github.io/FO.Games-/"
+      "url": "https://fogames.github.io/FO.Games/"
     }
   </script>
 
   <!-- Main Stylesheet; QR Code is loaded only when the user requests it. -->
-  <link rel="stylesheet" href="style.css?v=2.0.2" />
+  <link rel="stylesheet" href="style.css?v=2.0.1" />
 </head>
 
 <body>
@@ -235,9 +235,6 @@
         <button class="modal-icon-btn" id="btn-qr" onclick="toggleGameQRCode()" title="QR Code">
           <i class="fa-solid fa-qrcode"></i>
         </button>
-        <button class="modal-icon-btn shortcut-btn" id="btn-shortcut" onclick="openShortcutModal()" title="Add to Home Screen" aria-label="Add to Home Screen">
-          <i class="fa-solid fa-download"></i>
-        </button>
         <button class="modal-icon-btn" id="btn-fullscreen" title="Fullscreen">
           <i class="fa-solid fa-expand"></i>
         </button>
@@ -254,7 +251,7 @@
 
     <div class="modal-body">
       <div class="iframe-space" id="iframe-container">
-        <iframe id="gameIframe" src="" allowfullscreen allow="fullscreen; autoplay" loading="eager"></iframe>
+        <iframe id="gameIframe" src="" allowfullscreen allow="fullscreen; autoplay; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics" loading="eager"></iframe>
       </div>
 
       <section class="similar-games-section" aria-labelledby="similar-games-title">
@@ -297,26 +294,6 @@
     </div>
   </div>
 
-  <!-- نافذة إضافة اختصار للعبة الحالية -->
-  <div class="generic-modal" id="shortcutModal" style="display: none" role="dialog" aria-modal="true" aria-labelledby="shortcut-modal-title">
-    <div class="modal-content shortcut-modal-content">
-      <button class="shortcut-modal-close" onclick="closeShortcutModal()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="shortcut-preview-row">
-        <img id="shortcut-game-image" src="./icon.png" alt="" />
-        <div>
-          <h3 id="shortcut-modal-title">Create Game Shortcut</h3>
-          <p id="shortcut-game-name" class="shortcut-game-name"></p>
-        </div>
-      </div>
-      <p id="shortcut-modal-lead" class="modal-subtext"></p>
-      <ol id="shortcut-instructions" class="shortcut-instructions"></ol>
-      <div class="shortcut-modal-actions">
-        <button id="btn-copy-game-link" class="hero-primary" onclick="copyCurrentGameLink()"><i class="fa-solid fa-link"></i> Copy Direct Game Link</button>
-        <button class="btn-modal-close" onclick="closeShortcutModal()">Close</button>
-      </div>
-    </div>
-  </div>
-
   <!-- نافذة معلومات التذييل -->
   <div class="generic-modal" id="infoModal" style="display: none">
     <div class="modal-content">
@@ -350,7 +327,7 @@
         <p id="tutorial-text">Let's take a quick tour to show you around the platform features.</p>
       </div>
       <div class="tutorial-footer">
-        <span id="tutorial-step-counter" aria-live="polite">1 / 15</span>
+        <span id="tutorial-step-counter" aria-live="polite">1 / 14</span>
         <div class="tutorial-buttons">
           <button id="tutorial-prev" onclick="prevTutorialStep()"><i class="fa-solid fa-arrow-left"></i> السابق | Prev</button>
           <button id="tutorial-next" onclick="nextTutorialStep()">التالي | Next <i class="fa-solid fa-arrow-right"></i></button>
