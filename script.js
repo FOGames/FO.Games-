@@ -642,12 +642,6 @@ function openGameById(id) {
 
 async function openGame(game, setHash = true) {
   const indexedGame = getGameById(game.id) || game;
-  try {
-    await ensureDetailsLoaded();
-  } catch (error) {
-    console.error('Failed to load game details:', error);
-    return;
-  }
   game = getGameById(indexedGame.id) || indexedGame;
   const launchUrl = validateLaunchUrl(getLaunchUrl(game), game);
   if (!launchUrl) {
@@ -688,6 +682,12 @@ async function openGame(game, setHash = true) {
   document.getElementById('gameModal').style.display = 'flex';
   document.body.style.overflow = 'hidden';
   document.getElementById('qr-container').style.display = 'none';
+
+  // The index already contains launch and display data. Enrich metadata in the background
+  // instead of delaying the iframe, especially on mobile connections.
+  if (!detailsLoaded) {
+    ensureDetailsLoaded().catch(error => console.warn('[FO.Games][details] Background load failed', error));
+  }
 }
 
 function getSimilarGames(game, limit = 8) {

@@ -6,7 +6,6 @@ const PRECACHE = [
   './script.js',
   './games.json',
   './new.json',
-  './games-details.json',
   './manifest.json'
 ];
 
